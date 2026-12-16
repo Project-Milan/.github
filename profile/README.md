@@ -28,8 +28,12 @@ using them, something solid to start from.
 
 ## What gets published
 
-The code is portable C++ and is published in pieces, since most of the parts are useful without the
-rest. Roughly in this order:
+The code is portable C++. None of it is Minecraft's code, and none of it was copied or adapted from
+Minecraft's code: every line was written for this project. It contains no Microsoft or Mojang source
+code, binaries, assets or other proprietary material.
+
+It is published in pieces, since most of the parts are useful without the rest. Roughly in this
+order:
 
 - MoLang
 - the Bedrock network protocol, over RakNet and NetherNet
