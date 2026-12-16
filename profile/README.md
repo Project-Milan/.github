@@ -43,6 +43,12 @@ rest. Roughly in this order:
 
 There are no dates.
 
+Already available:
+
+- [uianimation-format](https://github.com/Project-Milan/uianimation-format): documentation of the
+  `.uianimation` binary format that Minecraft Earth's UI uses for timeline animations, with a
+  reference parser in Python
+
 ## Use of generative AI
 
 This project makes heavy use of Claude and Claude Code, Anthropic's AI model and coding tool. Much
