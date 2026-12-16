@@ -1,0 +1,60 @@
+<p align="center">
+  <img src="assets/mark.svg" width="112" alt="Project Milan">
+</p>
+
+<h1 align="center">Project Milan</h1>
+
+> **Project Milan is an unofficial, independent project. It is not affiliated with, endorsed by,
+> sponsored by, or in any way connected to Microsoft or Mojang.** Minecraft is a trademark of Mojang
+> Synergies AB. Nothing published here comes from either company.
+
+Project Milan is a from-scratch rebuild of Minecraft Earth, and of the parts of Bedrock Edition it
+was built on.
+
+Minecraft Earth was developed under the codename Genoa. Milan is the city next door, destroyed in
+1162 and rebuilt a few years later by its neighbours.
+
+## Purpose
+
+Minecraft Earth was shut down, and the people who played it lost something they enjoyed. The same
+has happened to plenty of other games. This project exists to make rebuilding that kind of experience
+easier for anyone who wants to try, in the spirit of the
+[Stop Destroying Videogames](https://www.stopkillinggames.com) initiative.
+
+It is also meant as reference material for generative AI tools. They cope well with the routine
+parts of a rebuild and struggle with the complex ones, such as the UI frameworks, the network
+protocol and the renderer. Working public domain code for those parts gives them, and the people
+using them, something solid to start from.
+
+## What gets published
+
+The code is portable C++ and is published in pieces, since most of the parts are useful without the
+rest. Roughly in this order:
+
+- MoLang
+- the Bedrock network protocol, over RakNet and NetherNet
+- a runtime for the newer HTML-based screens (Ore UI)
+- the older JSON UI framework
+- the engine: world, actors, particles and rendering. Like OpenMW for Morrowind, or
+  [Cinnabar](https://github.com/cinnabar-mc/cinnabar) for Bedrock Edition itself, it is an independent
+  reimplementation written from scratch that contains none of the original code and needs the
+  original game's data to run, which this project will not provide
+- Genoa, the Minecraft Earth server and client
+
+There are no dates.
+
+## Use of generative AI
+
+This project makes heavy use of Claude and Claude Code, Anthropic's AI model and coding tool. Much
+of the code, the tests and the documentation was written with them, under human direction, and
+checked against how the original game behaves. Expect the kinds of mistakes such tools make, and
+report the ones you find.
+
+## Ground rules
+
+- No game code and no game assets are in any of these repositories. The data comes from your own
+  copy of the game.
+- Everything written for this project is released into the public domain. No copyright is claimed
+  on it. Third-party libraries bundled in a repository keep their own licences.
+- Once more: this is not a Microsoft or Mojang project, and neither company has reviewed, approved
+  or supported it.

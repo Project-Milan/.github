@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Project Milan</title>
+  <rect width="512" height="512" rx="96" fill="#15171C"/>
+
+  <!-- The letter M on a 5 by 5 block grid: 68 px blocks on a 72 px step, inset 78 px. -->
+  <g fill="#EDE6DA">
+    <rect x="78" y="78" width="68" height="68" rx="6"/>
+    <rect x="366" y="78" width="68" height="68" rx="6"/>
+
+    <rect x="78" y="150" width="68" height="68" rx="6"/>
+    <rect x="150" y="150" width="68" height="68" rx="6"/>
+    <rect x="294" y="150" width="68" height="68" rx="6"/>
+    <rect x="366" y="150" width="68" height="68" rx="6"/>
+
+    <rect x="78" y="222" width="68" height="68" rx="6"/>
+    <rect x="366" y="222" width="68" height="68" rx="6"/>
+
+    <rect x="78" y="294" width="68" height="68" rx="6"/>
+    <rect x="366" y="294" width="68" height="68" rx="6"/>
+
+    <rect x="78" y="366" width="68" height="68" rx="6"/>
+    <rect x="366" y="366" width="68" height="68" rx="6"/>
+  </g>
+
+  <!-- The keystone: its empty slot, and the block on its way down into it. -->
+  <rect x="225" y="225" width="62" height="62" rx="5" fill="none" stroke="#EDE6DA" stroke-opacity="0.35"
+        stroke-width="6" stroke-dasharray="14 10"/>
+  <rect x="222" y="112" width="68" height="68" rx="6" fill="#D8472B"/>
+</svg>
