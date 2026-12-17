@@ -32,11 +32,9 @@ The code is portable C++. None of it is Minecraft's code, and none of it was cop
 Minecraft's code: every line was written for this project. It contains no Microsoft or Mojang source
 code, binaries, assets or other proprietary material.
 
-It is published in pieces, since most of the parts are useful without the rest. Roughly in this
-order:
+It is published in pieces, since most of the parts are useful without the rest. Still to come,
+roughly in this order:
 
-- MoLang
-- the Bedrock network protocol, over RakNet and NetherNet
 - a runtime for the newer HTML-based screens (Ore UI)
 - the older JSON UI framework
 - the engine: world, actors, particles and rendering. Like OpenMW for Morrowind, or
@@ -49,6 +47,12 @@ There are no dates.
 
 Already available:
 
+- [duomo](https://github.com/Project-Milan/duomo): a MoLang parser and evaluator
+- [navigli](https://github.com/Project-Milan/navigli): the client side of the Bedrock network
+  protocol. A session that connects over NetherNet and logs in, with readers and writers for the
+  packets. It has no RakNet transport of its own
+- [porta](https://github.com/Project-Milan/porta): the small base the other libraries share, with
+  logging, environment flags, file reads and a binary stream
 - [uianimation-format](https://github.com/Project-Milan/uianimation-format): documentation of the
   `.uianimation` binary format that Minecraft Earth's UI uses for timeline animations, with a
   reference parser in Python
