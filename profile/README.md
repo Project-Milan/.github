@@ -48,8 +48,9 @@ Already available:
 
 - [duomo](https://github.com/Project-Milan/duomo): a MoLang parser and evaluator
 - [galleria](https://github.com/Project-Milan/galleria): a small web UI runtime for the newer
-  HTML-based screens (Ore UI). It runs a page's script, styles and lays it out, and paints it into a
-  list of rectangles and images for any renderer to draw
+  HTML-based screens (Ore UI), built for the performance a video game needs. It runs a page's
+  script, styles and lays it out, and paints it every frame into a list of rectangles and images
+  for any renderer to draw
 - [navigli](https://github.com/Project-Milan/navigli): the client side of the Bedrock network
   protocol. A session that connects over NetherNet and logs in, with readers and writers for the
   packets. It has no RakNet transport of its own
