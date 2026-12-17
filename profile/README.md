@@ -57,6 +57,12 @@ Already available:
   `.uianimation` binary format that Minecraft Earth's UI uses for timeline animations, with a
   reference parser in Python
 
+The libraries are named after places in Milan. The Duomo is the cathedral at the centre of the city,
+and its name carries the "Mo" of MoLang. The Navigli are the canals that connected Milan to the
+lakes and rivers around it and carried the cathedral's marble into the city, as the protocol carries
+everything between a client and a server. A porta is one of the gates in the old city walls, which
+everything entering Milan passed through, as every other library passes through the shared base.
+
 ## Use of generative AI
 
 This project makes heavy use of Claude and Claude Code, Anthropic's AI model and coding tool. Much
