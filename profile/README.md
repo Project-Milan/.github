@@ -35,7 +35,6 @@ code, binaries, assets or other proprietary material.
 It is published in pieces, since most of the parts are useful without the rest. Still to come,
 roughly in this order:
 
-- a runtime for the newer HTML-based screens (Ore UI)
 - the older JSON UI framework
 - the engine: world, actors, particles and rendering. Like OpenMW for Morrowind, or
   [Cinnabar](https://github.com/cinnabar-mc/cinnabar) for Bedrock Edition itself, it is an independent
@@ -48,6 +47,9 @@ There are no dates.
 Already available:
 
 - [duomo](https://github.com/Project-Milan/duomo): a MoLang parser and evaluator
+- [galleria](https://github.com/Project-Milan/galleria): a small web UI runtime for the newer
+  HTML-based screens (Ore UI). It runs a page's script, styles and lays it out, and paints it into a
+  list of rectangles and images for any renderer to draw
 - [navigli](https://github.com/Project-Milan/navigli): the client side of the Bedrock network
   protocol. A session that connects over NetherNet and logs in, with readers and writers for the
   packets. It has no RakNet transport of its own
@@ -62,6 +64,8 @@ and its name carries the "Mo" of MoLang. The Navigli are the canals that connect
 lakes and rivers around it and carried the cathedral's marble into the city, as the protocol carries
 everything between a client and a server. A porta is one of the gates in the old city walls, which
 everything entering Milan passed through, as every other library passes through the shared base.
+The Galleria is the glass-roofed arcade beside the cathedral, lined with shop windows, as the runtime
+puts pages on show.
 
 ## Use of generative AI
 
